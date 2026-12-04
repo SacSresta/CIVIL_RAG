@@ -1,7 +1,7 @@
 [project]
 name = "civic-research"
 version = "0.1.0"
-description = "Add your description here"
+description = "PDF-based civic research prototype with retrieval-augmented generation"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
